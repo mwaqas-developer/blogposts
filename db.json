@@ -1,0 +1,40 @@
+{
+  "blogPosts": [
+    {
+      "id": 1,
+      "title": "5 Must-Have Accessories for Your New Smartphone",
+      "image": "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "excerpt": "Just got a new phone? Here are the top 5 accessories you should get to make the most of it.",
+      "date": {
+        "day": "22",
+        "month": "Oct"
+      },
+      "author": "Admin",
+      "category": "Accessories"
+    },
+    {
+      "id": 2,
+      "title": "How to Choose the Right Power Bank for Your Needs",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "excerpt": "A comprehensive guide to understanding power bank capacities, ports, and features.",
+      "date": {
+        "day": "21",
+        "month": "Oct"
+      },
+      "author": "Admin",
+      "category": "Tech Guide"
+    },
+    {
+      "id": 3,
+      "title": "The Ultimate Guide to Wireless Headphones",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "excerpt": "From noise cancellation to battery life, we cover everything you need to know about wireless audio.",
+      "date": {
+        "day": "20",
+        "month": "Oct"
+      },
+      "author": "Admin",
+      "category": "Audio"
+    }
+  ]
+}
